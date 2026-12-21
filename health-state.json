@@ -3,7 +3,7 @@
     "103.79.184.97": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "106.55.0.102": {
       "consecutive_failures": 0,
@@ -93,7 +93,7 @@
     "api.music.lerd.dpdns.org": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "api.nki.pw": {
       "consecutive_failures": 0,
@@ -191,9 +191,9 @@
       "last_status": "可用"
     },
     "mcp.nianxinxz.com": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "metings.qjqq.cn": {
       "consecutive_failures": 0,
@@ -305,14 +305,14 @@
     "helloworld": "可用",
     "huanyin": "可用",
     "huibq": "失效",
-    "hyw": "异常",
+    "hyw": "可用",
     "jiexiang": "可用",
-    "juhe": "可用",
+    "juhe": "异常",
     "qdy": "可用",
     "qingliang": "可用",
     "suyin": "可用",
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-21 04:26"
+  "updated_at": "2026-12-22 07:26"
 }
